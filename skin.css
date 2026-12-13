@@ -1,0 +1,183 @@
+/* ==========================================================================
+   myint.ordoanimi.com — skin v2 (2027)
+   Loaded after each page's own inline <style>. Two pages, two guards:
+     body:has(.cover)  — the profile page (long-form, dark hero, stat band)
+     body:has(.sheet)  — the r&eacute;sum&eacute; sheet (print-first, dense, A4)
+
+   Type and surfaces only. Nothing is moved, and none of the resume's print
+   rules are touched: sizes, breaks and @page stay exactly as they were.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap');
+
+:root{
+  --f:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --m:'DM Mono',ui-monospace,SFMono-Regular,monospace;
+}
+
+/* ==========================================================================
+   A. PROFILE PAGE
+   ========================================================================== */
+
+body:has(.cover){
+  background:var(--oa-page);
+  color:var(--oa-body);
+  font-family:var(--f);
+  font-size:1.0625rem;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  font-synthesis-weight:none;
+}
+body:has(.cover) h1,
+body:has(.cover) h2,
+body:has(.cover) h3,
+body:has(.cover) .serif{
+  font-family:var(--f)!important;
+  color:var(--oa-ink);
+  font-weight:600;
+  letter-spacing:-.028em;
+  line-height:1.1;
+  text-wrap:balance;
+}
+
+/* shell: 1200px grid, 62px masthead */
+body:has(.cover) .nav-in,
+body:has(.cover) .wrap,
+body:has(.cover) .cover-in,
+body:has(.cover) .hero,
+body:has(.cover) .stats-in,
+body:has(.cover) .contact-in,
+body:has(.cover) .foot{max-width:1200px}
+body:has(.cover) .nav-in{height:62px}
+
+/* masthead */
+body:has(.cover) .nav-brand img{border-radius:2px}
+body:has(.cover) .nav-brand span{
+  font-family:var(--f);font-weight:600;font-size:1rem;letter-spacing:-.01em;
+}
+body:has(.cover) .nav-links a{font-size:.88rem;letter-spacing:-.005em}
+body:has(.cover) .nav-cta{
+  border-radius:3px;font-family:var(--f);font-weight:500;
+  font-size:.86rem;padding:.5rem .95rem;
+}
+
+/* cover band */
+body:has(.cover) .cover-tag{font-family:var(--m);letter-spacing:.2em}
+
+/* hero */
+body:has(.cover) header{border-bottom-width:2px}
+body:has(.cover) .hero{padding:clamp(3.4rem,7vw,5.2rem) 1.5rem clamp(2.8rem,5vw,4rem)}
+body:has(.cover) .hero h1{
+  font-size:clamp(2.5rem,5.6vw,4.6rem);
+  letter-spacing:-.042em;
+  line-height:.99;
+  max-width:18ch;
+  margin-bottom:1.5rem;
+}
+body:has(.cover) .hero-lead{
+  font-size:clamp(1.1rem,1.4vw,1.28rem);
+  line-height:1.58;
+  max-width:58ch;
+}
+body:has(.cover) .avail{
+  font-family:var(--m);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+}
+body:has(.cover) .hero-role{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase}
+body:has(.cover) .btn{border-radius:3px;font-weight:500;font-size:.94rem;padding:.8rem 1.25rem}
+body:has(.cover) header .oa-wm{opacity:.05}
+
+/* stat band */
+body:has(.cover) .stat b{
+  font-family:var(--f);font-weight:600;font-size:clamp(1.7rem,2.4vw,2.1rem);
+  letter-spacing:-.035em;line-height:1;
+}
+body:has(.cover) .stat span{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase}
+
+/* sections */
+body:has(.cover) .sec{padding:clamp(2.8rem,5.5vw,4.2rem) 0}
+body:has(.cover) .eyebrow{
+  font-family:var(--m);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--oa-gold-deep);
+}
+body:has(.cover) .sec h2{
+  font-size:clamp(1.7rem,3.4vw,2.5rem);
+  letter-spacing:-.033em;
+  line-height:1.05;
+  max-width:24ch;
+}
+body:has(.cover) .sec .intro{max-width:64ch;font-size:1.04rem;line-height:1.68}
+body:has(.cover) .pledge{
+  font-family:var(--oa-font-book)!important;
+  font-size:clamp(1.25rem,2.4vw,1.62rem);
+  border-left-width:2px;
+  padding-left:1.3rem;
+  max-width:58ch;
+}
+
+/* cards: flat, hairline, no lift */
+body:has(.cover) .do,
+body:has(.cover) .tcard{
+  background:var(--oa-card);
+  border-radius:2px;
+  transition:background .16s,border-color .16s;
+}
+body:has(.cover) .do:hover{border-color:var(--oa-gold)}
+body:has(.cover) .do .n,
+body:has(.cover) .tcard .sector{
+  font-family:var(--m);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--oa-gold-deep);
+}
+body:has(.cover) .do h3{font-size:1.1rem;letter-spacing:-.02em;margin:.5rem 0}
+body:has(.cover) .tcard{
+  border-left:2px solid var(--oa-gold);
+  border-radius:0 2px 2px 0;
+  gap:.6rem;
+}
+body:has(.cover) .tcard h3{font-size:1.18rem;letter-spacing:-.02em;line-height:1.2}
+body:has(.cover) .do p,
+body:has(.cover) .tcard p{font-size:.93rem;color:var(--oa-muted);line-height:1.6}
+body:has(.cover) .tcard .metric{
+  font-size:.74rem;letter-spacing:.04em;border-radius:2px;
+  background:var(--oa-sunken);color:var(--oa-ink);
+}
+
+/* experience + chips */
+body:has(.cover) .exp-list .role{font-size:1.06rem;letter-spacing:-.02em}
+body:has(.cover) .exp-list .org{font-size:.9rem;color:var(--oa-muted)}
+body:has(.cover) .exp-side h3{
+  font-family:var(--m);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--oa-gold-deep);
+}
+body:has(.cover) .chip{
+  font-family:var(--m);font-size:.72rem;border-radius:2px;
+  background:var(--oa-card);border:1px solid var(--oa-border);
+}
+body:has(.cover) .sectors{font-size:.96rem;line-height:1.75;color:var(--oa-muted)}
+
+/* contact + footer */
+body:has(.cover) .contact h2{font-size:clamp(1.7rem,3.6vw,2.4rem);letter-spacing:-.035em}
+body:has(.cover) .contact p{font-size:1.04rem;line-height:1.62;max-width:54ch}
+body:has(.cover) .foot .tag{font-family:var(--m);font-size:.72rem;letter-spacing:.14em}
+body:has(.cover) .foot .copy{font-family:var(--m);font-size:.7rem;letter-spacing:.03em}
+body:has(.cover) .foot-brand img{border-radius:2px}
+
+/* ==========================================================================
+   B. RÉSUMÉ SHEET — type only
+   ========================================================================== */
+
+body:has(.sheet){font-family:var(--f)}
+body:has(.sheet) .rhead .name{
+  font-family:var(--f);font-weight:600;letter-spacing:-.022em;
+}
+body:has(.sheet) .job-role{font-family:var(--f);font-weight:600;letter-spacing:-.01em}
+body:has(.sheet) .rfoot,
+body:has(.sheet) .rhead .title,
+body:has(.sheet) .sec > h2{font-family:var(--m)}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body:has(.cover) .btn,
+  body:has(.cover) .do,
+  body:has(.cover) .tcard{transition:none!important}
+}
