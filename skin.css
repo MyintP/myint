@@ -81,7 +81,7 @@ body:has(.cover) .hero-lead{
   max-width:58ch;
 }
 body:has(.cover) .avail{
-  font-family:var(--m);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  font-family:var(--m);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
 }
 body:has(.cover) .hero-role{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase}
 body:has(.cover) .btn{border-radius:3px;font-weight:500;font-size:.94rem;padding:.8rem 1.25rem}
@@ -92,7 +92,7 @@ body:has(.cover) .stat b{
   font-family:var(--f);font-weight:600;font-size:clamp(1.7rem,2.4vw,2.1rem);
   letter-spacing:-.035em;line-height:1;
 }
-body:has(.cover) .stat span{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase}
+body:has(.cover) .stat span{font-size:.75rem;letter-spacing:.09em;text-transform:uppercase}
 
 /* sections */
 body:has(.cover) .sec{padding:clamp(2.8rem,5.5vw,4.2rem) 0}
@@ -125,7 +125,7 @@ body:has(.cover) .tcard{
 body:has(.cover) .do:hover{border-color:var(--oa-gold)}
 body:has(.cover) .do .n,
 body:has(.cover) .tcard .sector{
-  font-family:var(--m);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
+  font-family:var(--m);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;
   color:var(--oa-gold-deep);
 }
 body:has(.cover) .do h3{font-size:1.1rem;letter-spacing:-.02em;margin:.5rem 0}
@@ -138,7 +138,7 @@ body:has(.cover) .tcard h3{font-size:1.18rem;letter-spacing:-.02em;line-height:1
 body:has(.cover) .do p,
 body:has(.cover) .tcard p{font-size:.93rem;color:var(--oa-muted);line-height:1.6}
 body:has(.cover) .tcard .metric{
-  font-size:.74rem;letter-spacing:.04em;border-radius:2px;
+  font-size:.75rem;letter-spacing:.04em;border-radius:2px;
   background:var(--oa-sunken);color:var(--oa-ink);
 }
 
@@ -150,7 +150,7 @@ body:has(.cover) .exp-side h3{
   color:var(--oa-gold-deep);
 }
 body:has(.cover) .chip{
-  font-family:var(--m);font-size:.72rem;border-radius:2px;
+  font-family:var(--m);font-size:.75rem;border-radius:2px;
   background:var(--oa-card);border:1px solid var(--oa-border);
 }
 body:has(.cover) .sectors{font-size:.96rem;line-height:1.75;color:var(--oa-muted)}
@@ -158,7 +158,7 @@ body:has(.cover) .sectors{font-size:.96rem;line-height:1.75;color:var(--oa-muted
 /* contact + footer */
 body:has(.cover) .contact h2{font-size:clamp(1.7rem,3.6vw,2.4rem);letter-spacing:-.035em}
 body:has(.cover) .contact p{font-size:1.04rem;line-height:1.62;max-width:54ch}
-body:has(.cover) .foot .tag{font-family:var(--m);font-size:.72rem;letter-spacing:.14em}
+body:has(.cover) .foot .tag{font-family:var(--m);font-size:.75rem;letter-spacing:.14em}
 body:has(.cover) .foot .copy{font-family:var(--m);font-size:.7rem;letter-spacing:.03em}
 body:has(.cover) .foot-brand img{border-radius:2px}
 
