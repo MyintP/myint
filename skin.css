@@ -181,3 +181,8 @@ body:has(.sheet) .sec > h2{font-family:var(--m)}
   body:has(.cover) .do,
   body:has(.cover) .tcard{transition:none!important}
 }
+
+/* dark grounds: the heading rule above sets ink, which vanished on the ink header and contact band */
+body:has(.cover) header h1,
+body:has(.cover) .contact h2{color:var(--oa-card)}
+body:has(.cover) .contact .eyebrow{color:var(--oa-gold-light)}
